@@ -1,7 +1,7 @@
 Fairmont is a functional programming library that provides functions for everything from reactive programming to string manipulation to multi-methods. Specifically, Fairmont includes support for the following:
 
 - Core functional programming
-- Mult-methods
+- Multi-methods
 - Functional interfaces for built-in types
 - Filesystem and Process interfaces for use with Node
 - [[Reactive programming]]
