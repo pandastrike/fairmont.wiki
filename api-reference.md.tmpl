@@ -13,13 +13,17 @@
 {{#.}}
 #### [{{title}}](#{{name title}})
 {{#content}}
+
 <small>
+
 - {{#title}}**[{{.}}](#{{name .}})**{{/title}}
 {{#content}}
 [{{title}}](#{{name title}})
 {{#unless @last}} | {{/unless}}
 {{/content}}
+
 </small>
+
 {{/content}}
 
 {{/.}}

@@ -11,6 +11,9 @@
 ## Table of Contents
 
 #### [Core](#core)
+
+<small>
+
 - **[Core Functions](#core-functions)**
 [noOp](#noop)
  | 
@@ -45,6 +48,9 @@
 [given](#given)
 
 
+</small>
+
+
 #### [Multi-Methods](#multi-methods)
 
 <small>
@@ -56,10 +62,14 @@
  | 
 [lookup](#lookup)
 
+
 </small>
 
+
 #### [Helpers](#helpers)
+
 <small>
+
 - **[Array Helpers](#array-helpers)**
 [length](#length)
  | 
@@ -119,8 +129,12 @@
  | 
 [range](#range)
 
+
 </small>
+
+
 <small>
+
 - **[Hashing/Encoding Helpers](#hashingencoding-helpers)**
 [md5](#md5)
  | 
@@ -128,15 +142,23 @@
  | 
 [base64url](#base64url)
 
+
 </small>
+
+
 <small>
+
 - **[Promise Helpers](#promise-helpers)**
 [call](#call)
  | 
 [async](#async)
 
+
 </small>
+
+
 <small>
+
 - **[Math Helpers](#math-helpers)**
 [eq / neq](#eq--neq)
  | 
@@ -150,8 +172,12 @@
  | 
 [odd / even](#odd--even)
 
+
 </small>
+
+
 <small>
+
 - **[Object Functions](#object-functions)**
 [include, extend](#include-extend)
  | 
@@ -185,8 +211,12 @@
  | 
 [toJSON, fromJSON](#tojson-fromjson)
 
+
 </small>
+
+
 <small>
+
 - **[String Functions](#string-functions)**
 [toString](#tostring)
  | 
@@ -212,8 +242,12 @@
  | 
 [blank](#blank)
 
+
 </small>
+
+
 <small>
+
 - **[Type Functions](#type-functions)**
 [prototype](#prototype)
  | 
@@ -257,8 +291,12 @@
  | 
 [isPromise](#ispromise)
 
+
 </small>
+
+
 <small>
+
 - **[Utility Functions](#utility-functions)**
 [memoize](#memoize)
  | 
@@ -276,10 +314,14 @@
  | 
 [deepEqual](#deepequal)
 
+
 </small>
 
+
 #### [Reactive](#reactive)
+
 <small>
+
 - **[Iterators](#iterators)**
 [isIterable](#isiterable)
  | 
@@ -293,8 +335,12 @@
  | 
 [isDone](#isdone)
 
+
 </small>
+
+
 <small>
+
 - **[Reactors](#reactors)**
 [isReagent](#isreagent)
  | 
@@ -302,13 +348,21 @@
  | 
 [reactor](#reactor)
 
+
 </small>
+
+
 <small>
+
 - **[Observers](#observers)**
 [observe](#observe)
 
+
 </small>
+
+
 <small>
+
 - **[Adapters](#adapters)**
 [producer](#producer)
  | 
@@ -324,8 +378,12 @@
  | 
 [flow](#flow)
 
+
 </small>
+
+
 <small>
+
 - **[Filters](#filters)**
 [map](#map)
  | 
@@ -357,8 +415,12 @@
  | 
 [zip](#zip)
 
+
 </small>
+
+
 <small>
+
 - **[Reducers](#reducers)**
 [fold/reduce](#foldreduce)
  | 
@@ -386,19 +448,27 @@
  | 
 [delimit](#delimit)
 
+
 </small>
 
+
 #### [Process](#process)
+
 <small>
+
 - **[Process Functions](#process-functions)**
 [abort](#abort)
  | 
 [shell](#shell)
 
+
 </small>
 
+
 #### [File System](#file-system)
+
 <small>
+
 - **[File System Functions](#file-system-functions)**
 [read](#read)
  | 
@@ -434,7 +504,9 @@
  | 
 [isFile](#isfile)
 
+
 </small>
+
 
 
 ## Core
