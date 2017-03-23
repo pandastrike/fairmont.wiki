@@ -11,7 +11,6 @@
 ## Table of Contents
 
 #### [Core](#core)
-<small>
 - **[Core Functions](#core-functions)**
 [noOp](#noop)
  | 
@@ -45,7 +44,6 @@
  | 
 [given](#given)
 
-</small>
 
 #### [Multi-Methods](#multi-methods)
 <small>
